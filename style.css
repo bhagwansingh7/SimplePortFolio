@@ -1,0 +1,274 @@
+.container{
+    height: 100vh;
+    width: 100vw;
+    padding: 0;
+    margin: 0;
+    background-color: rgb(213, 19, 19);
+
+}
+.Navbar{
+    width: 100vw;
+
+    height: 10vh;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(223, 84, 49);
+
+}
+.Navbar .logo{
+    color: black;
+    text-decoration: black;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 22px;
+    padding: 10px;
+}
+    
+.Navbar .nav-list{
+    padding-right:44px;
+    display: flex;
+    justify-items: center;
+    gap: 44px;
+}
+.nav-list a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.nav-list a:hover{
+    color: rgb(255, 255, 255);
+    transition: all 0.3s ease-in-out;
+}
+.main .hero{
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    background-color:rgb(75, 25, 5);
+}
+.hero-image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top:100px;
+}
+.hero .hero-image img{
+ 
+   /* height: 50px;
+   width: 50px; */
+  
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    opacity: 0.8;
+    border: 2px solid black ;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease-in-out;
+
+}
+.hero .hero-image img:hover{
+    transform: scale(1.1);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    opacity: 1;
+}
+
+
+.hero .hero-text{
+    color: white;
+    text-align: center;
+    padding-top: 10px;
+    font-size: 12px;
+}
+.hero-text h1{
+    font-size: 44px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+.hero-text p{
+    font-size: 22px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+.hero-text #about{
+    font-size: 14px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    padding: 100px 100px;
+}
+.hero-text button{
+    padding: 10px 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 5px;
+    background-color: black;
+    color: rgb(48, 36, 158);
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+.hero-text button:hover{
+    background-color:rgb(25, 25, 97);
+    
+    transform: scale(1.1);
+    color: white;
+}
+.project{
+    display: flex;
+    overflow-y: scroll;
+    
+    gap: 20px;
+    padding: 20px;
+    background-color: rgb(199, 176, 176);
+}
+::-webkit-scrollbar {
+  display: none;
+}
+
+.project img{
+    height: 200px;
+    width: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease-in-out;
+
+}
+.project img:hover{
+    transform: scale(1.1);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+.project .project-text{
+    color: black;
+    text-align: center;
+    padding-top: 10px;
+    font-size: 12px;
+}
+.project-text h1{
+    font-size: 22px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+.skills{
+    /* display: flex; */
+    /* flex-direction: column; */
+    align-items: center;
+    background-color: rgb(157, 72, 72);
+    padding: 20px;
+    gap: 20px;
+}
+.skills h1{
+    font-size: 22px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    color: white;
+}  
+.skill-list{
+    display: flex;
+  
+    overflow-y: scroll;
+    gap: 20px;
+    justify-content: center;
+
+    
+}
+::-webkit-scrollbar {
+  display: none;
+}
+
+.skill-list .skill1{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    background-color: rgb(199, 176, 176);
+    padding: 10px;
+    border-radius: 10px;
+}
+.skill-list  img{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease-in-out;
+
+}
+.skill-list img:hover{
+       transform: scale(1.1);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+.footer{
+    width: 100vw;
+   
+    background-color:rgb(150, 79, 28);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border:1px solid;
+    border-radius: 15px;
+    margin-top: 50px;
+    margin-bottom: 100px;
+    padding: 20px;
+    background-color:rgb(150, 56, 16);
+}
+.contact-form #contact-page{
+    width: 50vw;
+    display: flex;
+    flex-direction: column;
+    margin-top: 10vh;
+    border-radius: 5px;
+   
+    padding: 20px;
+    border: 1px solid black;
+}
+#contact-page h1{
+
+    font-size: 22px;
+    align-items: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+#contact-page input, #contact-page textarea{
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: bold;
+    font-style: none;
+    text-transform: uppercase;
+}
+#contact-page button{
+    padding: 10px 14px;
+    margin-top: 10px;
+
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(150, 134, 238);
+    color: rgb(15, 7, 87);
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+#contact-page button:hover{
+    background-color:rgb(37, 37, 99);
+    
+    transform: scale(1.1);
+    color: white;
+}
